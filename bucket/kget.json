@@ -1,5 +1,5 @@
 {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "description": "Download manager for HTTP, FTP, SFTP, torrents, video sites and AI models (command line and desktop app).",
     "homepage": "https://github.com/davimf721/KGet",
     "license": "MIT",
@@ -7,12 +7,12 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/davimf721/KGet/releases/download/v1.9.1/kget-1.9.1-windows-x64.exe#/kget.exe",
-                "https://github.com/davimf721/KGet/releases/download/v1.9.1/kget-1.9.1-windows-x64-gui.exe#/kget-gui.exe"
+                "https://github.com/davimf721/KGet/releases/download/v1.9.2/kget-1.9.2-windows-x64.exe#/kget.exe",
+                "https://github.com/davimf721/KGet/releases/download/v1.9.2/kget-1.9.2-windows-x64-gui.exe#/kget-gui.exe"
             ],
             "hash": [
-                "14d44aff3006d5d2bc044ef6ce249b2e478dabef20e70510915370b221d9ae56",
-                "1c84d49e183751de8f64997e27b0e5d20284fd6c6ae99abc8a26674942086100"
+                "38b9a8bd0488d1c47ec8ed4494521ec55960861b2cbf21351aa4f95905eca2e4",
+                "b648b6e6c33e825580497901aa9cc801fa0d88746de08e8f3a72b5377de741c5"
             ]
         }
     },
